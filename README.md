@@ -1,2 +1,3 @@
-# profit-mix-optimizer6
-התאמת מסלולי השקעה בקרנות השתלמות
+# Profit Mix Optimizer (Streamlit) — v6
+
+Includes password gate via Streamlit Secrets (APP_PASSWORD).
